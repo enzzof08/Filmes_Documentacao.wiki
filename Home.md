@@ -30,7 +30,7 @@
 - RF03 - O sistema deve permitir a busca de filmes utilizando filtros por
 - RF04 - O sistema deve permitir a consulta de um filme específico através de um identificador único (ID).
 - RF05 - O sistema deve permitir a edição dos dados de um filme já existente.
-- RF06 - O sistema deve permitir a remoção de um filme do catálogo.[
+- RF06 - O sistema deve permitir a remoção de um filme do catálogo.
 
  REQUISITOS NÃO FUNCIONAIS:
 - RNF01 - A API deve retornar códigos de status HTTP semânticos (ex: 200, 201 , 400, 404 e 500 ).
